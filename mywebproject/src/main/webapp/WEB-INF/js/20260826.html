@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script>
+// 주석입니다
+console.log('hello');
+
+// 자료형 let, var
+// let -> 모든 자료형: 문자, 정수, 실수...
+// var -> 옛날 스타일
+// 자바에서의 final -> js에서의 const
+
+let a = 10;
+let b = "안녕하세요";
+let c = 1.34;
+let f
+let h = null;
+
+
+// let으로 만든 것은 브라우저 콘솔에서 수정할 수 있지만 const로 작성하면 수정할 수 없음
+const d = 3.14;
+
+console.log(a+c);
+console.log(a+b);
+console.log(f); // let f에 아무것도 저장해놓지 않았기 때문에 undefined라고 출력됨
+// console.log(g); <- 선언하지 않은 변수를 사용하려고 해서 오류가 남
+
+console.log(h); // h에 null을 넣어서 그대로 null이라고 출력됨
+
+let test1 = 5;
+let test2 = '5';
+
+console.log(test1 == test2); // ==는 자료형이 달라도 내용이 같으면 같다고 나옴
+console.log(test1 === test2); // ===는 자료형까지 같아야 true로 나옴 -> test1, test2 자료형이 다르므로 false로 출력됨
+
+a = 50;
+console.log(a > 10 ? 'a는 10보다 크다' : 'a는 10보다 크지 않다'); // if문과 비슷함
+
+
+let person = {
+		name : '김철수',
+		age : 25,
+		married : false
+};
+
+//console.log("사람이름: " + person.name);
+//console.log("사람이름: " + person['name']);
+//person.job = '프로그래머';
+//person.age = 30;
+//console.log(person);
+
+let person2 = {
+		name : '홍길동',
+		age : 24,
+		married : false
+};
+
+let personList = [person, person2, '안녕하세요'];
+
+console.log(personList);
+
+
+
+</script>
+
+
+
+</head>
+<body>
+
+</body>
+</html>

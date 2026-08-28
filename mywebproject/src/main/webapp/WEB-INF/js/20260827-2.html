@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script>
+	// js의 함수 > 자바의 메서드와 비슷한 역할: 반환형 자료 타입, 파라미터 자료 타입 등등 정할 필요 없음
+	function consolePrint(message, repeat) {
+		for (let i = 0; i < repeat; i++) {
+			console.log(i + " : " + message);
+		}
+		return 100;
+	}
+	
+	let a = consolePrint('안녕하세요', 10);	
+	console.log(a);
+	
+	const print = (message, repeat) => {
+		for(let i = 0; i < repeat; i++) {
+			console.log(i + " : " + message);
+		}
+		return repeat + 100;
+	}
+	
+	let b = print('반갑습니다!', 5);
+	
+</script>
+</head>
+<body>
+
+</body>
+</html>

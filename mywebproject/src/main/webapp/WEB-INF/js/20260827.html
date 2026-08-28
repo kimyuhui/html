@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Insert title here</title>
+<script>
+	let a = 10;
+	let b = 20;
+	console.log(typeof a); // number
+	
+	console.log(a > b); // false
+	console.log(a + b); // 30
+	console.log(a - b); // -10
+	console.log(a * b); // 200
+	console.log(a / b); // 0.5
+	
+	a = '10'; // number > string
+	b = 10; 
+	console.log(typeof a); // string
+	console.log(a == b); // == 연산자 > 내용이 같은지 비교
+	console.log(a === b); // === 연산자 > 자료형, 내용 모두 같은지 비교
+	
+	
+	// 주의!! {} : 객체 / [] : 배열
+	a = {
+			name : '홍길동',
+			age : 20,
+			birth : '20070202'
+			
+	};
+	
+	console.log(a);
+	console.log(a.name);
+	console.log(a['name']);
+	
+	a = [1, 2, 3];
+	a = [1, '안녕하세요', b, { name : '홍길동', age : 20, birth : '20070202', major : ['역사', '컴퓨터', '통계']}, [1, 2]];
+	console.log(a);
+	console.log('------------------------------------------------')
+	// if / else
+		a = 10;
+		if(a > 50) {
+			console.log("a는 50보다 큽니다");
+		} else if ( a > 25 ){
+			console.log("a는 25보다는 크지만 50보다는 작거나 같습니다");
+		} else {
+			console.log("a는 50보다 작습니다");
+		}
+		console.log('------------------------------------------------')
+		a =  1;
+		
+		switch (a){
+		case 1 :
+			console.log("a는 1이다");
+			break;
+		case 2 :
+			console.log("a는 2다");
+			break;
+		case 3 :
+			console.log("a는 3이다");
+			break;
+		default :
+			console.log("몰라");
+		}
+		console.log('------------------------------------------------')
+		
+		for(let a = 0; a < 10; a++) {
+			console.log("a : " + a);
+		}
+		
+		console.log('------------------------------------------------')
+		// for of -> 향상된 for문처럼 배열의 처음부터 끝까지 다 봄
+		a = [ 1,2, '안녕', 'js', 3, 4, 5];
+		console.log(a);
+		for(const temp of a) {
+			console.log(temp);
+		}
+		
+		a = {
+				name : '홍길동',
+				age : 20,
+				birth : '20070202'
+				
+		};
+		
+		console.log('------------------------------------------------')
+		
+		// for in -> 오브젝트의 key값을 순회함
+		for(const temp in a) {
+			console.log(temp);
+		}
+		// ex ) 
+		for(const temp in a) {
+			a[temp] = null;
+		} // 오브젝트의 Key에 저장된 Value를 전부 null로 바꿈
+		
+		
+		a = 10;
+		while ( a > 0 ) {
+			console.log('a는 0보다 큽니다. 현재 a : ' + a);
+			a--;
+		}
+		
+		
+</script>
+</head>
+<body>
+
+
+
+</body>
+</html>
